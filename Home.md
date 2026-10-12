@@ -1,8 +1,19 @@
+![MystTiq — Palworld Server Manager, fantasy island cover](https://raw.githubusercontent.com/wiki/Wad3M/MystTiq-Palworld-Server-Manager/assets/mysttiq-cover.png)
+
 # MystTiq Palworld Server Manager
 
 MystTiq manages Palworld dedicated servers through a desktop application and a separate headless service. The service runs the operations and keeps persistent state; the desktop connects locally or remotely.
 
 This wiki covers **v1.0.6.1**, the latest published release checked on **October 11, 2026**. Windows x64 has a downloadable self-contained package. Linux desktop/headless builds and a Docker build recipe are available from source. See [scope and verification](Documentation-Scope) for platform and testing limits.
+
+## Explore the wiki
+
+| Get started | Day-to-day administration |
+| --- | --- |
+| [![Start here: install, connect, configure](https://raw.githubusercontent.com/wiki/Wad3M/MystTiq-Palworld-Server-Manager/assets/start.svg)](Quick-Start) | [![Run your server: desktop, headless, monitoring](https://raw.githubusercontent.com/wiki/Wad3M/MystTiq-Palworld-Server-Manager/assets/operate.svg)](GUI-Guide) |
+| [Installation](Installation) · [Quick start](Quick-Start) · [Configuration](Configuration) | [GUI guide](GUI-Guide) · [Headless](Headless-and-Linux) · [Monitoring](Automation-and-Monitoring) |
+| [![Protect your world: backups, recovery, security](https://raw.githubusercontent.com/wiki/Wad3M/MystTiq-Palworld-Server-Manager/assets/protect.svg)](Backups-and-Restore) | [![Build and contribute: architecture, source, community](https://raw.githubusercontent.com/wiki/Wad3M/MystTiq-Palworld-Server-Manager/assets/build.svg)](Contributing) |
+| [Backups](Backups-and-Restore) · [Troubleshooting](Troubleshooting) · [Security](Security) | [Architecture](Architecture) · [Contributing](Contributing) · [FAQ](FAQ) |
 
 ## Start here
 

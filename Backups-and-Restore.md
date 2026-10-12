@@ -1,3 +1,5 @@
+![An island world protected inside a luminous teal sphere — conceptual backup illustration](https://raw.githubusercontent.com/wiki/Wad3M/MystTiq-Palworld-Server-Manager/assets/world-backup.png)
+
 # Backups and restore
 
 ## What a managed backup contains
