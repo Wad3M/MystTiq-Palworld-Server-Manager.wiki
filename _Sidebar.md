@@ -2,6 +2,8 @@
 
 [🏠 Home](Home)
 
+**v1.1.1.2 released** · v1.1.1.3 in progress
+
 **🟢 GET STARTED**
 
 - [Installation](Installation)

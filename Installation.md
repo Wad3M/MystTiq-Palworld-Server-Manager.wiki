@@ -4,22 +4,22 @@
 
 | Distribution | Use |
 | --- | --- |
-| `MystTiqPalworldServer_v1.0.6.1_Windows-x64.zip` | Windows desktop and matching headless service, with .NET included |
-| `MystTiqPalworldServer_v1.0.6.1_FullSource.zip` | Developer source |
+| `MystTiqPalworldServer_v1.1.1.2_Windows-x64.zip` | Windows desktop and matching headless service, with .NET included |
+| `MystTiqPalworldServer_v1.1.1.2_FullSource.zip` | Developer source |
 | `SHA256SUMS.txt` | Compare release ZIP checksums |
-| Linux build from source | Linux desktop or headless deployment |
-| Repository Docker recipe | Build a Linux service container yourself |
+| `MystTiqPalworldServer_v1.1.1.2_Linux-x64.zip` | Linux x64 desktop and matching headless service |
+| `MystTiqPalworldServer_v1.1.1.2_Docker-linux-x64.tar.gz` | Loadable Linux headless Docker image |
 
-The v1.0.6.1 release inspected for this wiki has the three named release assets above. Do not look for a current MSI/setup executable, downloadable Linux asset, or a documented public container registry image in that release.
+The v1.1.1.2 release includes all five assets above. Extract the desktop package in full; there is no MSI/setup installer. For the Docker image archive, see [Docker](Docker). Building from source remains optional.
 
 ## Windows package
 
-1. Open [v1.0.6.1](https://github.com/Wad3M/MystTiq-Palworld-Server-Manager/releases/tag/v1.0.6.1) and read the release notes.
+1. Open [v1.1.1.2](https://github.com/Wad3M/MystTiq-Palworld-Server-Manager/releases/tag/v1.1.1.2) and read the release notes.
 2. Download the Windows-x64 ZIP and `SHA256SUMS.txt` from the same release.
 3. Optionally calculate the ZIP checksum in PowerShell and compare the complete value with its entry in the checksum file:
 
    ```powershell
-   Get-FileHash -Algorithm SHA256 .\MystTiqPalworldServer_v1.0.6.1_Windows-x64.zip
+   Get-FileHash -Algorithm SHA256 .\MystTiqPalworldServer_v1.1.1.2_Windows-x64.zip
    ```
 
 4. Extract the entire ZIP into an application folder. Keep `headless` beside `MystTiq.Desktop.exe`; it contains the matching service.
@@ -62,9 +62,9 @@ Follow [Updates and releases](Updates-and-Releases). Back up the world and confi
 
 [Home](Home) · [Documentation scope](Documentation-Scope)
 
-Verified against **v1.0.6.1**, source revision `57a75a3`. Sources:
+Download instructions refreshed from [v1.1.1.2 release metadata](https://github.com/Wad3M/MystTiq-Palworld-Server-Manager/releases/tag/v1.1.1.2) on October 19, 2026. Build guidance retains the earlier source references below:
 
 - [README.md](https://github.com/Wad3M/MystTiq-Palworld-Server-Manager/blob/57a75a31aea29a1a6eeb18d421151cfdf04208f3/README.md)
 - [scripts/Package-GitHubRelease.ps1](https://github.com/Wad3M/MystTiq-Palworld-Server-Manager/blob/57a75a31aea29a1a6eeb18d421151cfdf04208f3/scripts/Package-GitHubRelease.ps1)
-- [release-notes/v1.0.6.1.md](https://github.com/Wad3M/MystTiq-Palworld-Server-Manager/blob/57a75a31aea29a1a6eeb18d421151cfdf04208f3/release-notes/v1.0.6.1.md)
+- [release-notes/v1.1.1.2.md](https://github.com/Wad3M/MystTiq-Palworld-Server-Manager/blob/35a220ebd0526bf9693085496443beb3b6422763/release-notes/v1.1.1.2.md)
 - [docs/linux/TESTED_ENVIRONMENT.md](https://github.com/Wad3M/MystTiq-Palworld-Server-Manager/blob/57a75a31aea29a1a6eeb18d421151cfdf04208f3/docs/linux/TESTED_ENVIRONMENT.md)

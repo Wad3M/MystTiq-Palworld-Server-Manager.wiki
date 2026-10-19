@@ -1,5 +1,15 @@
 # Documentation scope and verification
 
+## 📅 October 19, 2026 refresh
+
+The Home, release history, distribution instructions, FAQ distribution answers, Docker image examples, screenshot gallery and development credits were refreshed for **v1.1.1.2**, using [published release metadata](https://github.com/Wad3M/MystTiq-Palworld-Server-Manager/releases/tag/v1.1.1.2), source revision `35a220ebd0526bf9693085496443beb3b6422763`, and the supplied `MystTiqPalworldServer_v1.1.1.2_FullSource.zip`. GitHub lists Windows, Linux, Docker, FullSource and checksum assets. **v1.1.1.3 remains in progress and unreleased.**
+
+The featured Dashboard, Players, Backups and MOD Library screenshots visibly show v1.1.1.2 and are byte-identical between the supplied archive and repository. Older screenshots were not added. Release history now lists v1.1.0.0 onward newest-first.
+
+This was a documentation refresh, not a new acceptance run. Detailed operational pages and source citations retain their earlier baselines unless explicitly identified above. The historical observations below describe October 11, not the current release or a current audit of all features.
+
+## 🗂️ Original October 11 baseline
+
 This wiki was prepared on **October 11, 2026** from repository source revision **`57a75a31aea29a1a6eeb18d421151cfdf04208f3`**, the README, release notes, live GitHub release metadata and the existing wiki.
 
 The v1.0.6.1 tag resolves to `828f9528539ed1bc78c2acd64ef4df636be75f6f`. The inspected revision differs from that tag only by README release-history cleanup; the application source is unchanged.
@@ -12,7 +22,7 @@ Each guide links to pinned source files so readers can inspect the implementatio
 
 No game server, container, save edit, restore, network exposure or acceptance suite was executed while authoring this wiki. Verification consisted of source/release inspection and documentation checks. Project-recorded test results are attributed to the repository rather than represented as fresh tests.
 
-## Known distinctions retained in this wiki
+## Historical distinctions recorded on October 11
 
 - Current manager schema is 3; the checked-in Linux example remains schema 2.
 - Several Linux documents and scripts retain historical v0.3 headings even though current code implements later features.

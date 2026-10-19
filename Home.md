@@ -4,9 +4,17 @@
 
 MystTiq manages Palworld dedicated servers through a desktop application and a separate headless service. The service runs the operations and keeps persistent state; the desktop connects locally or remotely.
 
-This wiki covers **v1.0.6.1**, the latest published release checked on **October 11, 2026**. Windows x64 has a downloadable self-contained package. Linux desktop/headless builds and a Docker build recipe are available from source. See [scope and verification](Documentation-Scope) for platform and testing limits.
+**Current release: v1.1.1.2 · Accepted baseline: v1.1.0.0.** 🚧 **v1.1.1.3 is in progress and unreleased**, addressing repository branches and pull requests. Follow [open pull requests](https://github.com/Wad3M/MystTiq-Palworld-Server-Manager/pulls) for progress; final release scope is still being prepared.
 
-## Explore the wiki
+Windows and Linux x64 packages and a Docker image archive are available from [Releases](https://github.com/Wad3M/MystTiq-Palworld-Server-Manager/releases/tag/v1.1.1.2). This overview was refreshed on **October 19, 2026**; detailed guides retain their stated verification baselines. See [scope and verification](Documentation-Scope).
+
+## 📸 Your server at a glance
+
+![MystTiq v1.1.1.2 Dashboard with server controls and world status](https://raw.githubusercontent.com/Wad3M/MystTiq-Palworld-Server-Manager/35a220ebd0526bf9693085496443beb3b6422763/docs/images/01-dashboard.png)
+
+*Verified v1.1.1.2 demo-server screenshot from the supplied FullSource archive. See the [GUI gallery](GUI-Guide#screenshots) for Players, Backups and MOD Library.*
+
+## 🧭 Explore the wiki
 
 | Get started | Day-to-day administration |
 | --- | --- |
@@ -15,7 +23,7 @@ This wiki covers **v1.0.6.1**, the latest published release checked on **October
 | [![Protect your world: backups, recovery, security](https://raw.githubusercontent.com/wiki/Wad3M/MystTiq-Palworld-Server-Manager/assets/protect.svg)](Backups-and-Restore) | [![Build and contribute: architecture, source, community](https://raw.githubusercontent.com/wiki/Wad3M/MystTiq-Palworld-Server-Manager/assets/build.svg)](Contributing) |
 | [Backups](Backups-and-Restore) · [Troubleshooting](Troubleshooting) · [Security](Security) | [Architecture](Architecture) · [Contributing](Contributing) · [FAQ](FAQ) |
 
-## Start here
+## 🚀 Start here
 
 1. [Install MystTiq](Installation).
 2. [Create or adopt your first server](Quick-Start).
@@ -24,7 +32,7 @@ This wiki covers **v1.0.6.1**, the latest published release checked on **October
 
 Download from [GitHub Releases](https://github.com/Wad3M/MystTiq-Palworld-Server-Manager/releases). Choose the Windows-x64 ZIP for normal Windows use; FullSource is for building the application.
 
-## Administration guides
+## 🧰 Administration guides
 
 | Task | Guide |
 | --- | --- |
@@ -42,13 +50,19 @@ Download from [GitHub Releases](https://github.com/Wad3M/MystTiq-Palworld-Server
 | Understand or extend the code | [Architecture](Architecture) · [Contributing](Contributing) |
 | Get a short answer | [FAQ](FAQ) |
 
-## Important operating details
+## 💡 Important operating details
 
 - Closing the desktop window sends it to the tray. **Exit** follows a shutdown workflow; review [GUI guide](GUI-Guide) before using it on a live host.
 - A managed backup contains the save tree, not all server files, mods, manager configuration, or credentials.
 - Some player actions need a supported provider. A visible control does not guarantee that your server can perform it.
 - The browser view at `/web` is read-only, including for an Owner account.
-- On v1.0.6.1, check for the Dashboard's older-service warning after upgrading. See [wrong-character troubleshooting](Troubleshooting#players-get-a-new-or-wrong-character).
+- After upgrading, check for the Dashboard's older-service warning. See [wrong-character troubleshooting](Troubleshooting#players-get-a-new-or-wrong-character).
+
+## 🤝 Development credits
+
+MystTiq Palworld Server Manager was built through a combination of hand-written code and AI-assisted development with **Claude by Anthropic** and **ChatGPT by OpenAI**. Thank you to both tools for their assistance throughout development, alongside the human creativity, problem-solving and hands-on coding that bring the project to life.
+
+The project's maintainers remain responsible for reviewing, testing and maintaining the code and deciding what ships.
 
 MystTiq is an independent community project. Its code is MIT licensed; Palworld names and third-party artwork remain their owners' property.
 
@@ -56,7 +70,7 @@ MystTiq is an independent community project. Its code is MIT licensed; Palworld 
 
 [Home](Home) · [Documentation scope](Documentation-Scope)
 
-Verified against **v1.0.6.1**, source revision `57a75a3`. Sources:
+Overview, release status and screenshots refreshed for **v1.1.1.2** on October 19, 2026 using [release metadata](https://github.com/Wad3M/MystTiq-Palworld-Server-Manager/releases/tag/v1.1.1.2) and [README](https://github.com/Wad3M/MystTiq-Palworld-Server-Manager/blob/35a220ebd0526bf9693085496443beb3b6422763/README.md). Earlier operational sources retained below:
 
 - [README.md](https://github.com/Wad3M/MystTiq-Palworld-Server-Manager/blob/57a75a31aea29a1a6eeb18d421151cfdf04208f3/README.md)
 - [LICENSE](https://github.com/Wad3M/MystTiq-Palworld-Server-Manager/blob/57a75a31aea29a1a6eeb18d421151cfdf04208f3/LICENSE)

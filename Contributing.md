@@ -2,6 +2,12 @@
 
 Read the repository's [contribution guide](https://github.com/Wad3M/MystTiq-Palworld-Server-Manager/blob/main/CONTRIBUTING.md), code of conduct and security policy before proposing a change.
 
+## 🤝 Development credits
+
+MystTiq Palworld Server Manager was built through a combination of hand-written code and AI-assisted development with **Claude by Anthropic** and **ChatGPT by OpenAI**. Thank you to both tools for their assistance throughout development, alongside the human creativity, problem-solving and hands-on coding that bring the project to life.
+
+The project's maintainers remain responsible for reviewing, testing and maintaining the code and deciding what ships.
+
 ## Issues
 
 Search existing reports first. Include the application and service versions, OS (and Linux desktop environment if relevant), action performed, expected/actual result and exact error text. Redact tokens, passwords, public addresses, private player identifiers and personal logs. Do not attach production save files to a public issue.
