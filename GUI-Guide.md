@@ -6,7 +6,7 @@ The desktop is a client of a MystTiq service. Check the active connection and se
 
 | Page or area | What to do there |
 | --- | --- |
-| Dashboard | Check status, world day, addresses, warnings, and start/stop/restart controls |
+| Dashboard | Check status, world day, addresses, warnings, start/stop/restart controls, and the Server update card |
 | Server setup / environment | Inspect installation paths and dependencies, install/verify components |
 | Server > Launcher | Review launch settings, choose a preset, investigate stuck starts |
 | Configuration | Edit game settings, inspect changes, save/import/export |
@@ -20,6 +20,25 @@ The desktop is a client of a MystTiq service. Check the active connection and se
 | Doctor / diagnostics | Review findings and proposed fixes before applying them |
 | Host | Inspect resource usage/history and supported resource controls |
 | Security | Manage authorized access, accounts and remote connection details |
+
+## Dashboard server updates (v1.1.4.0)
+
+The **Server update** card beside LIFECYCLE shows the installed Palworld build and Steam's public build. Its status is **Up to date**, **Update available**, **Updating**, **Unavailable** or **Not installed**. Steam is checked on connection and every 15 minutes.
+
+1. Select the intended server and choose **Update Server** with an Admin account.
+2. Read the confirmation: it identifies running state and online players who will be disconnected.
+3. The service stops the server, takes a safety backup, runs SteamCMD, and restarts it if it was running.
+4. Follow progress on the card and inspect the activity log for the result.
+
+Closing the desktop does not cancel this service-side job. If backup or update fails, the workflow stops, attempts to restart a previously running server, and reports the failure. A conflicting start, backup, mod change or save edit prevents the update from starting.
+
+## Stop reasons and start at sign-in (included from v1.1.2.0)
+
+While stopped, Overall Health shows **Last stop: <reason> · <time>**. The activity log also identifies the action, account, automation rule or service event responsible. Stops recorded before this feature can have no reason; a crash remains a crash.
+
+In **Settings > Appearance**, **Start MystTiq when I sign in (opens in the tray)** is off by default. Enabling it starts the desktop and its helper at sign-in; Linux uses a desktop-session autostart entry. A previously running server can resume through crash recovery, while an intentionally stopped server stays stopped. Windows shutdown requests a world save and is no longer held up by hiding the window to the tray.
+
+If you move the application folder, turn the startup setting off and on again to point it to the new location.
 
 ## Typical operating session
 
@@ -49,26 +68,26 @@ Button colors communicate intent: red removes/deletes, purple opens, green verif
 
 ## 📸 Screenshots
 
-These v1.1.1.2 demo-server images were visually checked against the supplied FullSource archive and match the repository files. Demo status and data are illustrative.
+These screenshots are pinned to the official v1.1.4.0 source revision. Demo status and data are illustrative.
 
 ### 👥 Players
 
-![Player Directory with saved characters, guild membership and notes](https://raw.githubusercontent.com/Wad3M/MystTiq-Palworld-Server-Manager/35a220ebd0526bf9693085496443beb3b6422763/docs/images/03-players.png)
+![Player Directory with saved characters, guild membership and notes](https://raw.githubusercontent.com/Wad3M/MystTiq-Palworld-Server-Manager/454557685deede82b21cc9a3e51f7ce6f0785595/docs/images/03-players.png)
 
 ### 💾 Backups
 
-![Backup Center with verified archives, world days and retention controls](https://raw.githubusercontent.com/Wad3M/MystTiq-Palworld-Server-Manager/35a220ebd0526bf9693085496443beb3b6422763/docs/images/06-backups.png)
+![Backup Center with verified archives, world days and retention controls](https://raw.githubusercontent.com/Wad3M/MystTiq-Palworld-Server-Manager/454557685deede82b21cc9a3e51f7ce6f0785595/docs/images/06-backups.png)
 
 ### 🧩 MOD Library
 
-![Installed MODs, status, load order and profiles](https://raw.githubusercontent.com/Wad3M/MystTiq-Palworld-Server-Manager/35a220ebd0526bf9693085496443beb3b6422763/docs/images/07-mods.png)
+![Installed MODs, status, load order and profiles](https://raw.githubusercontent.com/Wad3M/MystTiq-Palworld-Server-Manager/454557685deede82b21cc9a3e51f7ce6f0785595/docs/images/07-mods.png)
 
 
 ---
 
 [Home](Home) · [Documentation scope](Documentation-Scope)
 
-Screenshot gallery and MOD Sources navigation refreshed for **v1.1.1.2** on October 19, 2026. Other operational details retain the v1.0.6.1 source references below:
+Screenshot gallery, Dashboard update workflow and sign-in/stop-reason guidance refreshed for **v1.1.4.0** on October 20, 2026. See [v1.1.4.0 release notes](https://github.com/Wad3M/MystTiq-Palworld-Server-Manager/releases/tag/v1.1.4.0) and [v1.1.2.0 notes](https://github.com/Wad3M/MystTiq-Palworld-Server-Manager/blob/454557685deede82b21cc9a3e51f7ce6f0785595/v1.1.2.0.md). Other operational details retain the v1.0.6.1 source references below:
 
 - [README.md](https://github.com/Wad3M/MystTiq-Palworld-Server-Manager/blob/57a75a31aea29a1a6eeb18d421151cfdf04208f3/README.md)
 - [src/MystTiq.Desktop/ViewModels/MainWindowViewModel.cs](https://github.com/Wad3M/MystTiq-Palworld-Server-Manager/blob/57a75a31aea29a1a6eeb18d421151cfdf04208f3/src/MystTiq.Desktop/ViewModels/MainWindowViewModel.cs)

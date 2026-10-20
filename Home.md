@@ -4,15 +4,19 @@
 
 MystTiq manages Palworld dedicated servers through a desktop application and a separate headless service. The service runs the operations and keeps persistent state; the desktop connects locally or remotely.
 
-**Current release: v1.1.1.2 · Accepted baseline: v1.1.0.0.** 🚧 **v1.1.1.3 is in progress and unreleased**, addressing repository branches and pull requests. Follow [open pull requests](https://github.com/Wad3M/MystTiq-Palworld-Server-Manager/pulls) for progress; final release scope is still being prepared.
+**Current release: v1.1.4.0.** Published October 20, 2026. The official four-part version corresponds to v1.1.4; there is no v1.1.3.0 release.
 
-Windows and Linux x64 packages and a Docker image archive are available from [Releases](https://github.com/Wad3M/MystTiq-Palworld-Server-Manager/releases/tag/v1.1.1.2). This overview was refreshed on **October 19, 2026**; detailed guides retain their stated verification baselines. See [scope and verification](Documentation-Scope).
+Windows and Linux x64 packages and a Docker image archive are available from [Releases](https://github.com/Wad3M/MystTiq-Palworld-Server-Manager/releases/tag/v1.1.4.0). This overview was refreshed on **October 20, 2026**; detailed guides retain their stated verification baselines. See [scope and verification](Documentation-Scope).
+
+## 🆕 What's new in v1.1.4.0
+
+Update Palworld directly from the Dashboard with build comparison, confirmation, a safety backup, service-side progress and restart when previously running. Multi-server process warnings and interrupted-stop logging are fixed. This release also includes stop reasons and optional start-at-sign-in behavior introduced in v1.1.2.0. See [Updates and releases](Updates-and-Releases) and [v1.1.4.0 release notes](https://github.com/Wad3M/MystTiq-Palworld-Server-Manager/releases/tag/v1.1.4.0).
 
 ## 📸 Your server at a glance
 
-![MystTiq v1.1.1.2 Dashboard with server controls and world status](https://raw.githubusercontent.com/Wad3M/MystTiq-Palworld-Server-Manager/35a220ebd0526bf9693085496443beb3b6422763/docs/images/01-dashboard.png)
+![MystTiq v1.1.4.0 Dashboard with server controls and world status](https://raw.githubusercontent.com/Wad3M/MystTiq-Palworld-Server-Manager/454557685deede82b21cc9a3e51f7ce6f0785595/docs/images/01-dashboard.png)
 
-*Verified v1.1.1.2 demo-server screenshot from the supplied FullSource archive. See the [GUI gallery](GUI-Guide#screenshots) for Players, Backups and MOD Library.*
+*Dashboard screenshot from the official v1.1.4.0 source package, including the Server update card. See the [GUI gallery](GUI-Guide#screenshots) for Players, Backups and MOD Library.*
 
 ## 🧭 Explore the wiki
 
@@ -70,7 +74,7 @@ MystTiq is an independent community project. Its code is MIT licensed; Palworld 
 
 [Home](Home) · [Documentation scope](Documentation-Scope)
 
-Overview, release status and screenshots refreshed for **v1.1.1.2** on October 19, 2026 using [release metadata](https://github.com/Wad3M/MystTiq-Palworld-Server-Manager/releases/tag/v1.1.1.2) and [README](https://github.com/Wad3M/MystTiq-Palworld-Server-Manager/blob/35a220ebd0526bf9693085496443beb3b6422763/README.md). Earlier operational sources retained below:
+Overview, release status and screenshots refreshed for **v1.1.4.0** on October 20, 2026 using [release metadata](https://github.com/Wad3M/MystTiq-Palworld-Server-Manager/releases/tag/v1.1.4.0) and [README](https://github.com/Wad3M/MystTiq-Palworld-Server-Manager/blob/454557685deede82b21cc9a3e51f7ce6f0785595/README.md). Earlier operational sources retained below:
 
 - [README.md](https://github.com/Wad3M/MystTiq-Palworld-Server-Manager/blob/57a75a31aea29a1a6eeb18d421151cfdf04208f3/README.md)
 - [LICENSE](https://github.com/Wad3M/MystTiq-Palworld-Server-Manager/blob/57a75a31aea29a1a6eeb18d421151cfdf04208f3/LICENSE)

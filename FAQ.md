@@ -6,7 +6,7 @@ The packaged Windows-x64 ZIP includes .NET. Building from source needs the .NET 
 
 ## Is there a current setup installer?
 
-The v1.1.1.2 release provides Windows and Linux ZIPs, a Docker image archive, FullSource ZIP and checksums. See [Installation](Installation). The old WPF application/installer was removed. Extract the whole ZIP and retain `headless`.
+The v1.1.4.0 release provides Windows and Linux ZIPs, a Docker image archive, FullSource ZIP and checksums. See [Installation](Installation). The old WPF application/installer was removed. Extract the whole ZIP and retain `headless`.
 
 ## Does closing the window stop my server?
 
@@ -22,7 +22,7 @@ No. `/web` provides read-only status, players and backups. Its sessions cannot p
 
 ## Is every Linux distribution or mod supported?
 
-No universal compatibility claim is made here. Linux and Docker downloads are available in v1.1.1.2, with source builds also supported. Use native Linux components and verify your platform/provider combination.
+No universal compatibility claim is made here. Linux and Docker downloads are available in v1.1.4.0, with source builds also supported. Use native Linux components and verify your platform/provider combination.
 
 ## Is a backup a copy of my complete installation?
 
@@ -64,7 +64,7 @@ Start with [Troubleshooting](Troubleshooting), then search repository issues. Re
 
 [Home](Home) · [Documentation scope](Documentation-Scope)
 
-Distribution answers refreshed for [v1.1.1.2](https://github.com/Wad3M/MystTiq-Palworld-Server-Manager/releases/tag/v1.1.1.2) on October 19, 2026. Other answers retain their v1.0.6.1 verification baseline; sources:
+Distribution answers refreshed for [v1.1.4.0](https://github.com/Wad3M/MystTiq-Palworld-Server-Manager/releases/tag/v1.1.4.0) on October 20, 2026. Other answers retain their v1.0.6.1 verification baseline; sources:
 
 - [README.md](https://github.com/Wad3M/MystTiq-Palworld-Server-Manager/blob/57a75a31aea29a1a6eeb18d421151cfdf04208f3/README.md)
 - [src/MystTiq.HeadlessHost/HeadlessBackupService.cs](https://github.com/Wad3M/MystTiq-Palworld-Server-Manager/blob/57a75a31aea29a1a6eeb18d421151cfdf04208f3/src/MystTiq.HeadlessHost/HeadlessBackupService.cs)

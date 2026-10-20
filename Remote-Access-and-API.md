@@ -53,6 +53,15 @@ The default profile also has legacy `/api/v1/...` aliases. Prefer explicit serve
 
 Expect missing/invalid authentication to be refused, insufficient roles/scopes to produce forbidden responses, and state/validation errors to prevent unsafe operations. Browser session restrictions apply in addition to ordinary role checks.
 
+## API additions included in v1.1.4.0
+
+The release notes identify server update status, job status and start-update routes (`GET /server/update`, `GET /server/update/job`, `POST /server/update`, relative to the server API route prefix). The update action requires Admin access and is executed by the service. Check the current source contract before integrating; the read-only browser session cannot become an administration client through these routes.
+
+Stopped-server status includes `lastStopReason` and `lastStopAt`. Stop, force-stop and restart requests can include a `reason` query parameter; activity records include the caller. Process status entries now include parent-process information.
+
+
+Source for these additions: [v1.1.4.0 release notes](https://github.com/Wad3M/MystTiq-Palworld-Server-Manager/releases/tag/v1.1.4.0) and [v1.1.2.0 notes](https://github.com/Wad3M/MystTiq-Palworld-Server-Manager/blob/454557685deede82b21cc9a3e51f7ce6f0785595/v1.1.2.0.md), reviewed October 20, 2026. Earlier sections retain the baselines below.
+
 ---
 
 [Home](Home) · [Documentation scope](Documentation-Scope)

@@ -4,14 +4,9 @@ First record the desktop version, running service version, operating system, act
 
 ## Players get a new or wrong character
 
-The v1.0.6.1 release addresses an older service continuing to run behind a newer desktop and Windows launch options associated with changed player identity.
+Use the current desktop and matching service, preserve world data and safety backups, and inspect the identity/player checks. The old **Like double-click** preset was removed in v1.1.1.0; instructions to select it apply only to historical versions.
 
-1. Install v1.0.6.1 with its matching `headless` folder.
-2. If the Dashboard shows the older-service warning, use **Update Service To This Version**.
-3. Open **Server > Launcher**, choose **Like double-click**, and select **Save Launcher Settings**.
-4. Restart the server and have the player join again.
-
-The release identifies `-log`, `-stdout`, `-FullStdOutLogOutput` and `-abslog` in this workflow. Preserve the world and safety backups; do not delete the original character while diagnosing an extra “Unknown Player.” These steps address the documented issue, not every possible save/identity problem.
+Since v1.1.1.0, returning players sent to character creation receive recovery guidance, non-Steam accounts are covered, and **Players > Player IDs** can link an account to its character. Follow the displayed instructions and verify ownership before a guarded character move. See [Players and world tools](Players-and-World-Tools) and [v1.1.1.0 notes](https://github.com/Wad3M/MystTiq-Palworld-Server-Manager/blob/454557685deede82b21cc9a3e51f7ce6f0785595/v1.1.1.0.md).
 
 ## Desktop cannot connect
 
@@ -58,6 +53,17 @@ Use an existing named account and enable service authentication. Browser sign-in
 ## Report an issue
 
 Search [existing issues](https://github.com/Wad3M/MystTiq-Palworld-Server-Manager/issues). Include versions, OS, exact steps, expected/actual behavior and redacted error text. Remove credentials, public addresses, private player identifiers and save files from public reports. Use the [Security](Security) process for vulnerabilities.
+
+## Dashboard updates, stop reasons and multi-server warnings
+
+- **Update Server unavailable:** check Admin permissions, the installed server and Steam build status, and whether a start, backup, mod change or save edit is already active.
+- **Update failed:** inspect the card, notification and activity log. A backup or update failure stops the workflow and attempts to restart a previously running server; verify its actual state before retrying.
+- **Unexpected stop:** inspect **Last stop** in Overall Health and the activity log. Stops recorded before v1.1.2.0 can lack a reason.
+- **Another PalServer process:** v1.1.4.0 stops misidentifying another MystTiq-managed server as an unrelated process. A manually started PalServer at another path is still reported.
+- **Startup points at an old folder:** turn **Start MystTiq when I sign in** off and on again after moving the application.
+
+
+Source for these additions: [v1.1.4.0 release notes](https://github.com/Wad3M/MystTiq-Palworld-Server-Manager/releases/tag/v1.1.4.0) and [v1.1.2.0 notes](https://github.com/Wad3M/MystTiq-Palworld-Server-Manager/blob/454557685deede82b21cc9a3e51f7ce6f0785595/v1.1.2.0.md), reviewed October 20, 2026. Earlier sections retain the baselines below.
 
 ---
 

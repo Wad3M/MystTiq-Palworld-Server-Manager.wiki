@@ -1,8 +1,18 @@
 # Documentation scope and verification
 
-## 📅 October 19, 2026 refresh
+## 📅 October 20, 2026 — v1.1.4.0 refresh
 
-The Home, release history, distribution instructions, FAQ distribution answers, Docker image examples, screenshot gallery and development credits were refreshed for **v1.1.1.2**, using [published release metadata](https://github.com/Wad3M/MystTiq-Palworld-Server-Manager/releases/tag/v1.1.1.2), source revision `35a220ebd0526bf9693085496443beb3b6422763`, and the supplied `MystTiqPalworldServer_v1.1.1.2_FullSource.zip`. GitHub lists Windows, Linux, Docker, FullSource and checksum assets. **v1.1.1.3 remains in progress and unreleased.**
+Updated Home, sidebar, release history, installation and Docker downloads, FAQ distribution answers, GUI guidance, monitoring, troubleshooting and API release additions against [v1.1.4.0 release notes](https://github.com/Wad3M/MystTiq-Palworld-Server-Manager/releases/tag/v1.1.4.0) and source revision `454557685deede82b21cc9a3e51f7ce6f0785595`. The official release is **v1.1.4.0**, not v1.1.4 or v1.1.3.0.
+
+All five official assets were downloaded and matched GitHub's SHA-256 digests; the four package hashes also matched `SHA256SUMS.txt`. Windows desktop and headless executable metadata both report 1.1.4.0. The Docker manifest names `mysttiq-headless:1.1.4.0`; the Linux packaged notes identify v1.1.4.0. Screenshot links now point to the release revision; the Dashboard screenshot was visually checked for the version and Server update card.
+
+The v1.1.1.3 dependency updates and v1.1.2.0 stop-reason/sign-in changes are documented as included changes based on the current source notes. This does not imply a separate published asset set for each intermediate version. The previous in-progress status is superseded.
+
+This is a documentation and package-identity check, not an application, container or game-server acceptance run. Unchanged operational sections retain their explicitly dated earlier evidence.
+
+## 📅 Historical October 19, 2026 refresh
+
+The Home, release history, distribution instructions, FAQ distribution answers, Docker image examples, screenshot gallery and development credits were refreshed for **v1.1.1.2**, using [published release metadata](https://github.com/Wad3M/MystTiq-Palworld-Server-Manager/releases/tag/v1.1.1.2), source revision `35a220ebd0526bf9693085496443beb3b6422763`, and the supplied `MystTiqPalworldServer_v1.1.1.2_FullSource.zip`. GitHub lists Windows, Linux, Docker, FullSource and checksum assets. At that time, v1.1.1.3 was described as in progress; this status is superseded by the October 20 refresh.
 
 The featured Dashboard, Players, Backups and MOD Library screenshots visibly show v1.1.1.2 and are byte-identical between the supplied archive and repository. Older screenshots were not added. Release history now lists v1.1.0.0 onward newest-first.
 

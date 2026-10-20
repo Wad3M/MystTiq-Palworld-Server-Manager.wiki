@@ -2,7 +2,7 @@
 
 [🏠 Home](Home)
 
-**v1.1.1.2 released** · v1.1.1.3 in progress
+**v1.1.4.0 released** · October 20, 2026
 
 **🟢 GET STARTED**
 

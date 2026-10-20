@@ -4,13 +4,13 @@ The repository includes a Linux headless container recipe. It runs MystTiq and t
 
 ## 📦 Load the released image
 
-Download the Docker archive and checksums from [v1.1.1.2](https://github.com/Wad3M/MystTiq-Palworld-Server-Manager/releases/tag/v1.1.1.2), verify the checksum, then load it:
+Download the Docker archive and checksums from [v1.1.4.0](https://github.com/Wad3M/MystTiq-Palworld-Server-Manager/releases/tag/v1.1.4.0), verify the checksum, then load it:
 
 ```bash
-docker load -i MystTiqPalworldServer_v1.1.1.2_Docker-linux-x64.tar.gz
+docker load -i MystTiqPalworldServer_v1.1.4.0_Docker-linux-x64.tar.gz
 ```
 
-The image is named `mysttiq-headless:1.1.1.2`. Continue with persistent storage below. No public image-registry address is documented; a source build is an alternative.
+The image is named `mysttiq-headless:1.1.4.0`. Continue with persistent storage below. No public image-registry address is documented; a source build is an alternative.
 
 ## Build an image
 
@@ -20,7 +20,7 @@ From a Bash shell at the repository root:
 mkdir -p artifacts/docker-wiki/app
 dotnet publish src/MystTiq.HeadlessHost/MystTiq.HeadlessHost.csproj -c Release -r linux-x64 --self-contained true -p:PublishSingleFile=true -p:PublishTrimmed=false -o artifacts/docker-wiki/app
 cp deploy/docker/Dockerfile deploy/docker/entrypoint.sh artifacts/docker-wiki/
-docker build -t mysttiq-headless:1.1.1.2 --build-arg VERSION=1.1.1.2 artifacts/docker-wiki
+docker build -t mysttiq-headless:1.1.4.0 --build-arg VERSION=1.1.4.0 artifacts/docker-wiki
 ```
 
 Use source matching the version tag and LF line endings for `entrypoint.sh`. This procedure follows the repository's publish/build recipe; it was not executed as part of authoring this wiki.
@@ -29,7 +29,7 @@ Use source matching the version tag and LF line endings for `entrypoint.sh`. Thi
 
 ```bash
 docker volume create mysttiq-data
-docker run -d --name mysttiq --restart unless-stopped -p 127.0.0.1:8213:8213 -p 8211:8211/udp -v mysttiq-data:/data mysttiq-headless:1.1.1.2
+docker run -d --name mysttiq --restart unless-stopped -p 127.0.0.1:8213:8213 -p 8211:8211/udp -v mysttiq-data:/data mysttiq-headless:1.1.4.0
 docker logs mysttiq
 ```
 
@@ -62,7 +62,7 @@ See [Remote access](Remote-Access-and-API), [Backups](Backups-and-Restore), and 
 
 [Home](Home) · [Documentation scope](Documentation-Scope)
 
-Image download and version examples refreshed from [v1.1.1.2 release notes](https://github.com/Wad3M/MystTiq-Palworld-Server-Manager/blob/35a220ebd0526bf9693085496443beb3b6422763/release-notes/v1.1.1.2.md) on October 19, 2026. Container internals retain the earlier source references below; no container was run during this refresh:
+Image download and version examples refreshed from [v1.1.4.0 release notes](https://github.com/Wad3M/MystTiq-Palworld-Server-Manager/blob/454557685deede82b21cc9a3e51f7ce6f0785595/v1.1.4.0.md) on October 20, 2026. Container internals retain the earlier source references below; no container was run during this refresh:
 
 - [deploy/docker/Dockerfile](https://github.com/Wad3M/MystTiq-Palworld-Server-Manager/blob/57a75a31aea29a1a6eeb18d421151cfdf04208f3/deploy/docker/Dockerfile)
 - [deploy/docker/entrypoint.sh](https://github.com/Wad3M/MystTiq-Palworld-Server-Manager/blob/57a75a31aea29a1a6eeb18d421151cfdf04208f3/deploy/docker/entrypoint.sh)

@@ -34,6 +34,15 @@ The UI includes CPU, memory, disk/network information and seven-day host history
 
 Priority, eco mode, processor-core and bandwidth controls have platform/game-specific limits. The bandwidth feature changes game settings; it is not operating-system traffic shaping.
 
+## Release additions through v1.1.4.0
+
+Stopped-server status includes the last stop reason and time. Activity records distinguish desktop actions, Discord users, named automation rules, service shutdown and API callers. Interrupted stop requests now leave a **Server stop interrupted** record.
+
+Optional start-at-sign-in is configured in Settings > Appearance and starts in the tray. A server running before shutdown can restart through recovery; one deliberately stopped stays stopped. Dashboard server updates execute on the service and continue without an open desktop; see [GUI guide](GUI-Guide).
+
+
+Source for these additions: [v1.1.4.0 release notes](https://github.com/Wad3M/MystTiq-Palworld-Server-Manager/releases/tag/v1.1.4.0) and [v1.1.2.0 notes](https://github.com/Wad3M/MystTiq-Palworld-Server-Manager/blob/454557685deede82b21cc9a3e51f7ce6f0785595/v1.1.2.0.md), reviewed October 20, 2026. Earlier sections retain the baselines below.
+
 ---
 
 [Home](Home) · [Documentation scope](Documentation-Scope)
